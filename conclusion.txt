@@ -1,0 +1,4 @@
+Conclusion:
+The Random Forest classifier performed better overall compared to the single Decision Tree, achieving higher accuracy and precision, leading to a superior F1-Score. While the Decision Tree found slightly more attrited employees (higher recall), it produced too many false positives. Random Forest often outperforms single Decision Trees because it is an ensemble method; it builds multiple uncorrelated trees and averages their predictions, significantly reducing the variance and overfitting that single trees suffer from. 
+
+One major limitation of a single Decision Tree is its tendency to overfit the training data, capturing noise and leading to poor generalization on unseen data. Conversely, one limitation of a Random Forest is its lack of interpretability; unlike a single decision tree that can be easily visualized and understood as a set of rules, a Random Forest acts as a "black box" due to the aggregation of hundreds of separate trees.
